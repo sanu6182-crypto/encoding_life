@@ -1,5 +1,5 @@
 # Spend It Right — AI Campaign Planning Co-Pilot
-
+https://encodinglife-ca4xkik6ffryem7cz2ciym.streamlit.app/
 An AI-powered influencer marketing co-pilot that converts plain-English campaign goals and budgets into data-backed creator allocations, 80% confidence interval view forecasts, and auditable spending plans.
 
 ## Key Features
